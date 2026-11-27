@@ -1,0 +1,556 @@
+{
+  "medusa": {
+    "scientificName": "Mnemiopsis leidyi",
+    "query": "https://api.obis.org/v3/occurrence?scientificname=Mnemiopsis+leidyi&startdate=2026-01-01&enddate=2026-10-31&size=500",
+    "total": 86,
+    "months": [
+      {
+        "count": 31,
+        "datasets": [
+          "Fuente no indicada",
+          "iNaturalist research-grade observations"
+        ],
+        "examples": [
+          {
+            "url": "https://observation.org/observation/384785256",
+            "date": "2026-01-24",
+            "region": "NL"
+          },
+          {
+            "url": "https://observation.org/observation/384785256",
+            "date": "2026-01-24",
+            "region": "NL"
+          },
+          {
+            "url": "https://observation.org/observation/384714827",
+            "date": "2026-01-24",
+            "region": "NL"
+          }
+        ]
+      },
+      {
+        "count": 9,
+        "datasets": [
+          "Fuente no indicada",
+          "iNaturalist research-grade observations"
+        ],
+        "examples": [
+          {
+            "url": "https://observation.org/observation/386789511",
+            "date": "2026-02-25",
+            "region": "NL"
+          },
+          {
+            "url": "https://www.inaturalist.org/observations/338946777",
+            "date": "2026-02-14T10:16:58-05:00",
+            "region": "US"
+          },
+          {
+            "url": "https://observation.org/observation/386775583",
+            "date": "2026-02-25",
+            "region": "NL"
+          }
+        ]
+      },
+      {
+        "count": 13,
+        "datasets": [
+          "iNaturalist research-grade observations"
+        ],
+        "examples": [
+          {
+            "url": "https://www.inaturalist.org/observations/342157011",
+            "date": "2026-03-08T14:16:33-04:00",
+            "region": "US"
+          },
+          {
+            "url": "https://www.inaturalist.org/observations/344995735",
+            "date": "2026-03-21T18:02:33-04:00",
+            "region": "US"
+          },
+          {
+            "url": "https://www.inaturalist.org/observations/344111589",
+            "date": "2026-03-20T18:30:33-04:00",
+            "region": "US"
+          }
+        ]
+      },
+      {
+        "count": 5,
+        "datasets": [
+          "iNaturalist research-grade observations"
+        ],
+        "examples": [
+          {
+            "url": "https://www.inaturalist.org/observations/352920613",
+            "date": "2026-04-24T13:58:09-04:00",
+            "region": "US"
+          },
+          {
+            "url": "https://www.inaturalist.org/observations/354470525",
+            "date": "2026-04-26T14:52:41+02:00",
+            "region": "IT"
+          },
+          {
+            "url": "https://www.inaturalist.org/observations/354420216",
+            "date": "2026-04-25T11:19:36-05:00",
+            "region": "US"
+          }
+        ]
+      },
+      {
+        "count": 10,
+        "datasets": [
+          "iNaturalist research-grade observations"
+        ],
+        "examples": [
+          {
+            "url": "https://www.inaturalist.org/observations/366119176",
+            "date": "2026-05-14T11:07:40+02:00",
+            "region": "SE"
+          },
+          {
+            "url": "https://www.inaturalist.org/observations/360551499",
+            "date": "2026-05-02T14:24:00+03:00",
+            "region": "UA"
+          },
+          {
+            "url": "https://www.inaturalist.org/observations/363335639",
+            "date": "2026-05-20T08:18:14-04:00",
+            "region": "US"
+          }
+        ]
+      },
+      {
+        "count": 10,
+        "datasets": [
+          "iNaturalist research-grade observations"
+        ],
+        "examples": [
+          {
+            "url": "https://www.inaturalist.org/observations/369334944",
+            "date": "2026-06-07T16:27:19+02:00",
+            "region": "FR"
+          },
+          {
+            "url": "https://www.inaturalist.org/observations/370873403",
+            "date": "2026-06-12T12:11:41+02:00",
+            "region": "FR"
+          },
+          {
+            "url": "https://www.inaturalist.org/observations/371342759",
+            "date": "2026-06-13T15:40:42-04:00",
+            "region": "US"
+          }
+        ]
+      },
+      {
+        "count": 8,
+        "datasets": [
+          "iNaturalist research-grade observations"
+        ],
+        "examples": [
+          {
+            "url": "https://www.inaturalist.org/observations/380114780",
+            "date": "2026-07-03T12:12:00-04:00",
+            "region": "US"
+          },
+          {
+            "url": "https://www.inaturalist.org/observations/382545829",
+            "date": "2026-07-16T16:04:00+02:00",
+            "region": "FR"
+          },
+          {
+            "url": "https://www.inaturalist.org/observations/382950027",
+            "date": "2026-07-19T12:33:00+02:00",
+            "region": "FR"
+          }
+        ]
+      },
+      {
+        "count": 0,
+        "datasets": [],
+        "examples": []
+      },
+      {
+        "count": 0,
+        "datasets": [],
+        "examples": []
+      },
+      {
+        "count": 0,
+        "datasets": [],
+        "examples": []
+      }
+    ],
+    "scope": "Global, sin filtro de región o profundidad",
+    "accessed": "2026-11-26"
+  },
+  "plancton": {
+    "scientificName": "Noctiluca scintillans",
+    "query": "https://api.obis.org/v3/occurrence?scientificname=Noctiluca+scintillans&startdate=2026-01-01&enddate=2026-10-31&size=500",
+    "total": 17,
+    "months": [
+      {
+        "count": 2,
+        "datasets": [
+          "iNaturalist research-grade observations"
+        ],
+        "examples": [
+          {
+            "url": "https://www.inaturalist.org/observations/336461260",
+            "date": "2026-01-28T07:53:00+09:00",
+            "region": "ID"
+          },
+          {
+            "url": "https://www.inaturalist.org/observations/333905251",
+            "date": "2026-01-07T10:52:04+11:00",
+            "region": "AU"
+          }
+        ]
+      },
+      {
+        "count": 1,
+        "datasets": [
+          "iNaturalist research-grade observations"
+        ],
+        "examples": [
+          {
+            "url": "https://www.inaturalist.org/observations/378075926",
+            "date": "2026-02-10T21:44:13+13:00",
+            "region": "NZ"
+          }
+        ]
+      },
+      {
+        "count": 2,
+        "datasets": [
+          "iNaturalist research-grade observations"
+        ],
+        "examples": [
+          {
+            "url": "https://www.inaturalist.org/observations/342043373",
+            "date": "2026-03-08T22:13:51+11:00",
+            "region": "AU"
+          },
+          {
+            "url": "https://www.inaturalist.org/observations/346309072",
+            "date": "2026-03-30T19:37:00+08:00",
+            "region": "CN"
+          }
+        ]
+      },
+      {
+        "count": 4,
+        "datasets": [
+          "Fuente no indicada",
+          "iNaturalist research-grade observations"
+        ],
+        "examples": [
+          {
+            "url": "https://observation.org/observation/392926321",
+            "date": "2026-04-13",
+            "region": "NL"
+          },
+          {
+            "url": "https://www.inaturalist.org/observations/351062317",
+            "date": "2026-04-16T08:21:00+10:00",
+            "region": "AU"
+          },
+          {
+            "url": "https://www.inaturalist.org/observations/351728486",
+            "date": "2026-04-14T22:00:00+08:00",
+            "region": "TW"
+          }
+        ]
+      },
+      {
+        "count": 6,
+        "datasets": [
+          "Fuente no indicada",
+          "iNaturalist research-grade observations"
+        ],
+        "examples": [
+          {
+            "url": "https://www.inaturalist.org/observations/360722640",
+            "date": "2026-05-11T10:05:10-07:00",
+            "region": "US"
+          },
+          {
+            "url": "https://www.inaturalist.org/observations/359046804",
+            "date": "2026-05-06T00:34:30-08:00",
+            "region": "US"
+          },
+          {
+            "url": "https://www.inaturalist.org/observations/366817695",
+            "date": "2026-05-29T00:36:28+12:00",
+            "region": "NZ"
+          }
+        ]
+      },
+      {
+        "count": 1,
+        "datasets": [
+          "iNaturalist research-grade observations"
+        ],
+        "examples": [
+          {
+            "url": "https://www.inaturalist.org/observations/369956519",
+            "date": "2026-06-03T22:10:00-07:00",
+            "region": "US"
+          }
+        ]
+      },
+      {
+        "count": 1,
+        "datasets": [
+          "iNaturalist research-grade observations"
+        ],
+        "examples": [
+          {
+            "url": "https://www.inaturalist.org/observations/379828230",
+            "date": "2026-07-09T18:50:19+09:30",
+            "region": "AU"
+          }
+        ]
+      },
+      {
+        "count": 0,
+        "datasets": [],
+        "examples": []
+      },
+      {
+        "count": 0,
+        "datasets": [],
+        "examples": []
+      },
+      {
+        "count": 0,
+        "datasets": [],
+        "examples": []
+      }
+    ],
+    "scope": "Global, sin filtro de región o profundidad",
+    "accessed": "2026-11-26"
+  },
+  "pez": {
+    "scientificName": "Melanocetus johnsonii",
+    "query": "https://api.obis.org/v3/occurrence?scientificname=Melanocetus+johnsonii&startdate=2026-01-01&enddate=2026-10-31&size=500",
+    "total": 0,
+    "months": [
+      {
+        "count": 0,
+        "datasets": [],
+        "examples": []
+      },
+      {
+        "count": 0,
+        "datasets": [],
+        "examples": []
+      },
+      {
+        "count": 0,
+        "datasets": [],
+        "examples": []
+      },
+      {
+        "count": 0,
+        "datasets": [],
+        "examples": []
+      },
+      {
+        "count": 0,
+        "datasets": [],
+        "examples": []
+      },
+      {
+        "count": 0,
+        "datasets": [],
+        "examples": []
+      },
+      {
+        "count": 0,
+        "datasets": [],
+        "examples": []
+      },
+      {
+        "count": 0,
+        "datasets": [],
+        "examples": []
+      },
+      {
+        "count": 0,
+        "datasets": [],
+        "examples": []
+      },
+      {
+        "count": 0,
+        "datasets": [],
+        "examples": []
+      }
+    ],
+    "scope": "Global, sin filtro de región o profundidad",
+    "accessed": "2026-11-26"
+  },
+  "tiburon": {
+    "scientificName": "Dalatias licha",
+    "query": "https://api.obis.org/v3/occurrence?scientificname=Dalatias+licha&startdate=2026-01-01&enddate=2026-10-31&size=500",
+    "total": 6,
+    "months": [
+      {
+        "count": 4,
+        "datasets": [
+          "Fuente no indicada",
+          "iNaturalist research-grade observations"
+        ],
+        "examples": [
+          {
+            "url": "https://observation.org/observation/383853229",
+            "date": "2026-01-11",
+            "region": "ES"
+          },
+          {
+            "url": "https://www.inaturalist.org/observations/336752817",
+            "date": "2026-01-30T13:13:00+13:00",
+            "region": "NZ"
+          },
+          {
+            "url": "https://observation.org/observation/383853229",
+            "date": "2026-01-11",
+            "region": "ES"
+          }
+        ]
+      },
+      {
+        "count": 1,
+        "datasets": [
+          "iNaturalist research-grade observations"
+        ],
+        "examples": [
+          {
+            "url": "https://www.inaturalist.org/observations/340751195",
+            "date": "2026-02-24T08:47:00+01:00",
+            "region": "DZ"
+          }
+        ]
+      },
+      {
+        "count": 0,
+        "datasets": [],
+        "examples": []
+      },
+      {
+        "count": 0,
+        "datasets": [],
+        "examples": []
+      },
+      {
+        "count": 0,
+        "datasets": [],
+        "examples": []
+      },
+      {
+        "count": 0,
+        "datasets": [],
+        "examples": []
+      },
+      {
+        "count": 1,
+        "datasets": [
+          "iNaturalist research-grade observations"
+        ],
+        "examples": [
+          {
+            "url": "https://www.inaturalist.org/observations/378539028",
+            "date": "2026-07-04T01:00:00+12:00",
+            "region": "NZ"
+          }
+        ]
+      },
+      {
+        "count": 0,
+        "datasets": [],
+        "examples": []
+      },
+      {
+        "count": 0,
+        "datasets": [],
+        "examples": []
+      },
+      {
+        "count": 0,
+        "datasets": [],
+        "examples": []
+      }
+    ],
+    "scope": "Global, sin filtro de región o profundidad",
+    "accessed": "2026-11-26"
+  },
+  "calamar": {
+    "scientificName": "Watasenia scintillans",
+    "query": "https://api.obis.org/v3/occurrence?scientificname=Watasenia+scintillans&startdate=2026-01-01&enddate=2026-10-31&size=500",
+    "total": 1,
+    "months": [
+      {
+        "count": 0,
+        "datasets": [],
+        "examples": []
+      },
+      {
+        "count": 0,
+        "datasets": [],
+        "examples": []
+      },
+      {
+        "count": 1,
+        "datasets": [
+          "iNaturalist research-grade observations"
+        ],
+        "examples": [
+          {
+            "url": "https://www.inaturalist.org/observations/374915356",
+            "date": "2026-03-21T07:56:13+09:00",
+            "region": "JP"
+          }
+        ]
+      },
+      {
+        "count": 0,
+        "datasets": [],
+        "examples": []
+      },
+      {
+        "count": 0,
+        "datasets": [],
+        "examples": []
+      },
+      {
+        "count": 0,
+        "datasets": [],
+        "examples": []
+      },
+      {
+        "count": 0,
+        "datasets": [],
+        "examples": []
+      },
+      {
+        "count": 0,
+        "datasets": [],
+        "examples": []
+      },
+      {
+        "count": 0,
+        "datasets": [],
+        "examples": []
+      },
+      {
+        "count": 0,
+        "datasets": [],
+        "examples": []
+      }
+    ],
+    "scope": "Global, sin filtro de región o profundidad",
+    "accessed": "2026-11-26"
+  }
+}
